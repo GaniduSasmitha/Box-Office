@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Office</title>
+  <link rel="stylesheet" href="./CSS/home.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="./images/logo-removebg.png" alt="My Movie Site Logo">
+      <span>Box Office</span>
+    </div>
+
+    <!-- 🔹 Hamburger (mobile only) -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <!-- Menu Links -->
+    <ul class="nav-links">
+      <li><a href="index.html">All Movies</a></li>
+      <li><a href="index.html">TV Shows</a></li>
+
+      <!-- Languages Dropdown -->
+      <li class="dropdown">
+        <a href="#">Languages</a>
+        <ul class="dropdown-content">
+          <li><a href="#" onclick="filterMovies('English')"> English </a></li>
+          <li><a href="#" onclick="filterMovies('Sinhala')"> Sinhala </a></li>
+          <li><a href="#" onclick="filterMovies('Tamil')"> Tamil </a></li>
+          <li><a href="#" onclick="filterMovies('Hindi')"> Hindi </a></li>
+        </ul>
+      </li>
+
+      <!-- Genres Dropdown -->
+      <li class="dropdown">
+        <a href="#">Genres</a>
+        <ul class="dropdown-content">
+          <li><a href="#" onclick="filterMovies('Action')">Action</a></li>
+          <li><a href="#" onclick="filterMovies('Crime')">Crime</a></li>
+          <li><a href="#" onclick="filterMovies('Horror')">Horror</a></li>
+          <li><a href="#" onclick="filterMovies('Mystery')">Mystery</a></li>
+          <li><a href="#" onclick="filterMovies('Thriller')">Thriller</a></li>
+          <li><a href="#" onclick="filterMovies('Fantasy')">Fantasy</a></li>
+          <li><a href="#" onclick="filterMovies('Drama')">Drama</a></li>
+          <li><a href="#" onclick="filterMovies('Comedy')">Comedy</a></li>
+          <li><a href="#" onclick="filterMovies('Romance')">Romance</a></li>
+          <li><a href="#" onclick="filterMovies('Sci-Fi')">Sci-Fi</a></li>
+          <li><a href="#" onclick="filterMovies('Adventure')">Adventure</a></li>
+          <li><a href="#" onclick="filterMovies('Family')">Family</a></li>
+          <li><a href="#" onclick="filterMovies('Animation')">Animation</a></li>
+          <li><a href="#" onclick="filterMovies('18+')">18+</a></li>
+        </ul>
+      </li>
+
+      <!-- Years Dropdown -->
+      <li class="dropdown">
+        <a href="#">Years</a>
+        <ul class="dropdown-content">
+          <li><a href="#" onclick="filterMovies('2025')">2025</a></li>
+          <li><a href="#" onclick="filterMovies('2024')">2024</a></li>
+          <li><a href="#" onclick="filterMovies('2023')">2023</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search movies..." onkeyup="searchMovies()">
+    </div>
+  </nav>
+
+  <!-- Movie List -->
+  <main id="movie-list">
+    <div class="movie-card" data-genre="Horror,Mystery" data-language="English" data-year="2025" onclick="window.location.href='movie.html?id=weapons'">
+      <img src="./images/images.jpg" alt="Movie 1">
+      <h3>Weapons (2025)</h3>
+      <p>Horror/Mystery | English</p>
+    </div>
+
+    <div class="movie-card" data-genre="Comedy,Drama" data-language="Hindi" data-year="2025" onclick="window.location.href='movie.html?id=Sitaare Zameen Par'">
+      <img src="./images/sitaare.jpg" alt="Movie 2">
+      <h3>Sitaare Zameen Par (2025)</h3>
+      <p>Comedy/Drama | Hindi</p>
+    </div>
+
+    <div class="movie-card" data-genre="Comedy,Sci-Fi" data-language="English" data-year="2025" onclick="window.location.href='movie.html?id=Lilo and Stitch'">
+      <img src="./images/lilo.jpg" alt="Movie 3">
+      <h3>Lilo & Stitch (2025)</h3>
+      <p>Comedy/Sci-fi | English</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© 2025 Box Office. All Rights Reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./JS/script.js"></script>
+</body>
+</html>
